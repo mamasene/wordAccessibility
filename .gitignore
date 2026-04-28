@@ -1,0 +1,21 @@
+# Build output
+*.nvda-addon
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled translations
+*.mo
+
+# SCons
+.sconsign.dblite
+*.pot
+
+# Generated manifest (built from manifest.ini.tpl by SCons)
+# addon/manifest.ini
+
+# Generated doc (English, built from readme.md at root)
+addon/doc/en/

@@ -1,0 +1,29 @@
+# Word Accessibility NVDA Add-on
+# Copyright (C) 2024-2026 Mama Sene
+# This file is distributed under the same license as the wordAccessibility package.
+#
+# NOTE : les msgid sont en français car le build PowerShell génère un .mo vide
+# (msgfmt absent). _() retourne le msgid directement → le français s'affiche
+# sans traduction. Pour une future traduction anglaise, inverser msgid/msgstr
+# et installer msgfmt (paquet gettext).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: wordAccessibility 0.3.2\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Translators: Announced when a checkbox is checked
+msgid "coché"
+msgstr "coché"
+
+# Translators: Announced when a checkbox is unchecked
+msgid "non coché"
+msgstr "non coché"
+
+# Translators: Message when no dialog text is stored
+msgid "Aucun message de dialogue mémorisé"
+msgstr "Aucun message de dialogue mémorisé"

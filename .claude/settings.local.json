@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe:*)",
+      "Bash(unzip:*)",
+      "WebSearch",
+      "Bash(clear)"
+    ]
+  }
+}
